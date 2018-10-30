@@ -33,7 +33,6 @@ No_of_MV_LV_subs: Number of MV to LV substations are needed to cover peak load; 
 
 **lcoe:** The levelized cost of electricity. The LCOE by a specific source represents the final cost of electricity given by a power plant over its life time and is calculated with the following equation:
 
-http://mathurl.com/yc85w29n
+<a href="https://www.codecogs.com/eqnedit.php?latex=LCOE=&space;\sum_{t=1}^{n}\left[I_t&plus;\left(OM\right)_t&plus;F_t)/(1&plus;r)^t)/\sum_{t=1}^{n}\left[E_t/(1&plus;r)^t\right]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?LCOE=&space;\sum_{t=1}^{n}\left[I_t&plus;\left(OM\right)_t&plus;F_t)/(1&plus;r)^t)/\sum_{t=1}^{n}\left[E_t/(1&plus;r)^t\right]" title="LCOE= \sum_{t=1}^{n}\left[I_t+\left(OM\right)_t+F_t)/(1+r)^t)/\sum_{t=1}^{n}\left[E_t/(1+r)^t\right]" /></a>
 
 where, n is the lifetime of the wind power system. It is the investment cost for a power plant in year (t). O&Mt are the operation and maintenance costs in ($/kWh) in year (t). Ft is the fuel expenditures in ($/kWh) in year (t). Et is the electricity generated in (kWh) in year (t), r is the discount rate.
-
