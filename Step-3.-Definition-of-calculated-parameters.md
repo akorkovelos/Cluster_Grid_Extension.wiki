@@ -18,7 +18,7 @@ The calculation of lcoe requires the calculation of the total investment cost th
 
 **LV_km:** Kilometers of LV network needed to cover peak load; depends on the unit length described above
 
-**No_of_MV_lines: **Number of MV lines necessary by comparing capacity and area limitations; if peak load is very high or distance of settlement from the existing grid network is above a specified limit (e.g. 50 km) then no MV lines are used; the algorithm selects HV lines instead.
+**No_of_MV_lines:** Number of MV lines necessary by comparing capacity and area limitations; if peak load is very high or distance of settlement from the existing grid network is above a specified limit (e.g. 50 km) then no MV lines are used; the algorithm selects HV lines instead.
 
 **MV_km:** Kilometers of MV network needed to cover peak load; depends on the unit length described above
 No_of_MV_LV_subs: Number of MV to LV substations are needed to cover peak load; this is based on the type of substations and to the km of MV lines needed. 
