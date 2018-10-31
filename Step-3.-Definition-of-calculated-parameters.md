@@ -29,7 +29,7 @@ No_of_MV_LV_subs: Number of MV to LV substations are needed to cover peak load; 
 
 **No_of_HV_LV_subs:** Number of HV to LV substations are needed to cover peak load; this is based on the type of substations and to the km of HV lines needed. 
 
-**total_investment_cost: **The aggregate of all the system components multiplied with their relative unit costs
+**total_investment_cost:** The aggregate of all the system components multiplied with their relative unit costs
 
 **lcoe:** The levelized cost of electricity. The LCOE by a specific source represents the final cost of electricity given by a power plant over its life time and is calculated with the following equation:
 
