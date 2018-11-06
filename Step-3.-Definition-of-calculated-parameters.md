@@ -2,9 +2,15 @@ The calculation of lcoe requires the calculation of the total investment cost th
 
 **average_load:** Total consumption in a settlement divided by hours in a year (kW)
 
+<a href="http://www.codecogs.com/eqnedit.php?latex=AverageLoad&space;=&space;\frac{people&space;*&space;AccessTarget&plus;&space;ProductiveDemand}{8760}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?AverageLoad&space;=&space;\frac{people&space;*&space;AccessTarget&plus;&space;ProductiveDemand}{8760}" title="AverageLoad = \frac{people * AccessTarget+ ProductiveDemand}{8760}" /></a>
+
 **peak_load:** Total consumption in the settlement divided by the base to peak load ratio (kW)
 
+<a href="http://www.codecogs.com/eqnedit.php?latex=PeakLoad&space;=&space;\frac{AvergeLoad}{BaseToPeakLoad}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?PeakLoad&space;=&space;\frac{AvergeLoad}{BaseToPeakLoad}" title="PeakLoad = \frac{AvergeLoad}{BaseToPeakLoad}" /></a>
+
 **no_of_service_transf:** The number of service required in order to cover electricity demand in each settlement. 
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=NoOfServiceTransf&space;=&space;\left&space;\lceil&space;max\left&space;\{&space;\frac{Smax}{TransformerType},\frac{TotalNodes}{MaxNodesPerTransformer},\frac{ClusterArea}{MaxTranformerArea}&space;\right&space;\}&space;\right&space;\rceil" target="_blank"><img src="http://latex.codecogs.com/gif.latex?NoOfServiceTransf&space;=&space;\left&space;\lceil&space;max\left&space;\{&space;\frac{Smax}{TransformerType},\frac{TotalNodes}{MaxNodesPerTransformer},\frac{ClusterArea}{MaxTranformerArea}&space;\right&space;\}&space;\right&space;\rceil" title="NoOfServiceTransf = \left \lceil max\left \{ \frac{Smax}{TransformerType},\frac{TotalNodes}{MaxNodesPerTransformer},\frac{ClusterArea}{MaxTranformerArea} \right \} \right \rceil" /></a>
 
 **max_MV_load:** Theoretical load that MV lines can transfer and still be competitive against HV lines
 
