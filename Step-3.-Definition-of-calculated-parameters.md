@@ -18,6 +18,23 @@ where:
 
 <a href="http://www.codecogs.com/eqnedit.php?latex=MaxTranformerArea&space;=&space;\pi&space;*&space;LVLineMaxLength^{2}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?MaxTranformerArea&space;=&space;\pi&space;*&space;LVLineMaxLength^{2}" title="MaxTranformerArea = \pi * LVLineMaxLength^{2}" /></a>
 -------------------------------------------------------------------------------------------------------------------------
+**LV_km:** Kilometers of LV network needed to cover peak load; depends on the unit length described above
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=LVkm&space;=&space;clusterLVLinesLength&space;&plus;&space;TransformerLVLinesLength" target="_blank"><img src="http://latex.codecogs.com/gif.latex?LVkm&space;=&space;clusterLVLinesLength&space;&plus;&space;TransformerLVLinesLength" title="LVkm = clusterLVLinesLength + TransformerLVLinesLength" /></a>
+
+where:
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=clusterLVLinesLength&space;=&space;\frac{2}{3}&space;*&space;clusterRadius&space;*&space;NoOfServiceTransf" target="_blank"><img src="http://latex.codecogs.com/gif.latex?clusterLVLinesLength&space;=&space;\frac{2}{3}&space;*&space;clusterRadius&space;*&space;NoOfServiceTransf" title="clusterLVLinesLength = \frac{2}{3} * clusterRadius * NoOfServiceTransf" /></a>
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=TransformerLVLinesLength&space;=&space;\frac{2}{3}&space;*&space;TransformerRadius&space;*&space;TotalNodes" target="_blank"><img src="http://latex.codecogs.com/gif.latex?TransformerLVLinesLength&space;=&space;\frac{2}{3}&space;*&space;TransformerRadius&space;*&space;TotalNodes" title="TransformerLVLinesLength = \frac{2}{3} * TransformerRadius * TotalNodes" /></a>
+
+and 
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=clusterRadius&space;=&space;\left&space;(\frac{clusterArea}{\pi}&space;\right&space;)^{\frac{1}{2}}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?clusterRadius&space;=&space;\left&space;(\frac{clusterArea}{\pi}&space;\right&space;)^{\frac{1}{2}}" title="clusterRadius = \left (\frac{clusterArea}{\pi} \right )^{\frac{1}{2}}" /></a>
+
+<a href="http://www.codecogs.com/eqnedit.php?latex=TransformerRadius&space;=&space;(&space;\frac{\frac{clusterArea}{NoOfServiceTransf}}{\pi})^{\frac{1}{2}}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?TransformerRadius&space;=&space;(&space;\frac{\frac{clusterArea}{NoOfServiceTransf}}{\pi})^{\frac{1}{2}}" title="TransformerRadius = ( \frac{\frac{clusterArea}{NoOfServiceTransf}}{\pi})^{\frac{1}{2}}" /></a>
+
+-------------------------------------------------------------------------------------------------------------------------
 **max_MV_load:** Theoretical load that MV lines can transfer and still be competitive against HV lines
 
 **LV_line_unit:** The unit length of each LV network; it depends on the type of LV line available, peak load and number of demand nodes in the settlement.
@@ -27,8 +44,6 @@ where:
 **LV_capacity_limit:** Load that each LV network can cover based on its nominal characteristics; based on this value we estimate how many LV networks are needed for the peak demand to be covered
 
 **No_of_LV_lines:** Number of LV networks necessary by comparing capacity and area limitations
-
-**LV_km:** Kilometers of LV network needed to cover peak load; depends on the unit length described above
 
 **No_of_MV_lines:** Number of MV lines necessary by comparing capacity and area limitations; if peak load is very high or distance of settlement from the existing grid network is above a specified limit (e.g. 50 km) then no MV lines are used; the algorithm selects HV lines instead.
 
