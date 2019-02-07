@@ -12,4 +12,4 @@
 1. https://www.esmap.org/sites/default/files/esmap-files/Rpt_gridextensionesm227.pdf
 1. https://www-emeraldinsight-com.focus.lib.kth.se/doi/full/10.1108/17506221211259673
 1. Power Distribution Planning Reference Book Second Edition, Revised and Expanded (Book) by H. Lee Willis
-https://betterexplained.com/articles/techniques-for-adding-the-numbers-1-to-100/
+1. https://betterexplained.com/articles/techniques-for-adding-the-numbers-1-to-100/
